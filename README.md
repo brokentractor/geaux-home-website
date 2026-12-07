@@ -8,7 +8,7 @@ Broken Tractor (Michael) manages the site for Lacy; she does not have GitHub or 
 - **Code:** GitHub `brokentractor/geaux-home-website` (public, so the files can be moved anywhere if needed).
 - **Hosting:** Netlify team `michael-alford`, project `geaux-home-website` (free plan, ~13 credits per publish; bundle changes).
 - **Forms:** Netlify Forms, form name `contact`. Email notifications: lacy@geauxhomerealestate.com (she must click Confirm in Netlify's email).
-- **Domain:** geauxhomerealestate.com, Lacy's GoDaddy account (Michael has delegate access). DNS moves from Real Geeks to GoDaddy on launch day.
+- **Domain:** geauxhomerealestate.com, Lacy's GoDaddy account. Michael needs her to invite him through GoDaddy Delegate Access (not confirmed as of Dec 8). DNS moves from Real Geeks to GoDaddy on launch day.
 - **Email:** Lacy's Google Workspace. Keep the MX/SPF records when changing DNS.
 - **To move the site off our accounts:** connect the repository (or a copy) to any host, then point the domain's DNS at it.
 
