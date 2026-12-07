@@ -8,7 +8,7 @@ Broken Tractor (Michael) manages the site for Lacy; she does not have GitHub or 
 - **Code:** GitHub `brokentractor/geaux-home-website` (public, so the files can be moved anywhere if needed).
 - **Hosting:** Netlify team `michael-alford`, project `geaux-home-website` (free plan, ~13 credits per publish; bundle changes).
 - **Forms:** Netlify Forms, form name `contact`. Email notifications: lacy@geauxhomerealestate.com (she must click Confirm in Netlify's email).
-- **Domain:** geauxhomerealestate.com, Lacy's GoDaddy account. Michael needs her to invite him through GoDaddy Delegate Access (not confirmed as of Dec 8). DNS moves from Real Geeks to GoDaddy on launch day.
+- **Domain:** geauxhomerealestate.com, Lacy's GoDaddy account; Michael has GoDaddy Delegate Access (confirmed Dec 8). DNS is hosted at GoDaddy since Dec 8. Each DNS save asks for a one-time code emailed to Michael. DNS moves from Real Geeks to GoDaddy on launch day.
 - **Email:** Lacy's Google Workspace. Keep the MX/SPF records when changing DNS.
 - **To move the site off our accounts:** connect the repository (or a copy) to any host, then point the domain's DNS at it.
 
@@ -30,6 +30,6 @@ Every publish to the live site (a push to `main`) costs 15 Netlify credits. The 
 - [x] Lacy reviewed the privacy notice and site wording (Nov 23); blog draft note removed
 - [x] Remove the draft banner and footer links to /launch/
 - [x] Search engines: robots.txt allows crawling and lists the sitemap; noindex removed from the 53 sitemap pages (goes live with the launch merge). The 404, /launch/ and /review/ pages keep noindex on purpose.
-- [ ] Launch day DNS: the domain's nameservers are Real Geeks' (rgnameserver.com). Recreate these in GoDaddy DNS before switching nameservers: MX aspmx.l.google.com (1), alt1/alt2.aspmx.l.google.com (5), alt3/alt4.aspmx.l.google.com (10); TXT `v=spf1 include:_spf.google.com ~all`; CNAME mail -> ghs.google.com; plus the root and www records for Netlify. Add the custom domain in Netlify. Nameserver changes can take up to 48 hours to spread.
+- [x] Launch day DNS (done Dec 8): the domain's nameservers are Real Geeks' (rgnameserver.com). Recreate these in GoDaddy DNS before switching nameservers: MX aspmx.l.google.com (1), alt1/alt2.aspmx.l.google.com (5), alt3/alt4.aspmx.l.google.com (10); TXT `v=spf1 include:_spf.google.com ~all`; CNAME mail -> ghs.google.com; plus the root and www records for Netlify. Add the custom domain in Netlify. Nameserver changes can take up to 48 hours to spread.
 - [x] No analytics on the site (privacy notice says so). If any are added, update the notice.
 - [x] Redirects for old Real Geeks URLs (`_redirects`, covers all ~12,000 addresses in the old sitemap)
