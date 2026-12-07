@@ -26,7 +26,7 @@ Every publish to the live site (a push to `main`) costs 15 Netlify credits. The 
 - [x] Forms send through Netlify Forms: `contact`, `wish-list`, `home-value`, `market-report`. Nothing a visitor types goes into the page address.
 - [x] Netlify form detection on
 - [x] Form email notification to lacy@geauxhomerealestate.com for every form (confirmed Nov 23); all four forms tested and reached her. Michael's copy was removed at launch (Dec 8); only Lacy gets form emails. The 12 test submissions were deleted on Dec 8.
-- [ ] Property search: embed the Flexmls IDX link (free IDX Lite Link from Lacy's Flexmls: Preferences > IDX Manager; or the paid SmartFrame), registration off. GBRAR (Alex) says no separate approval is needed; setup instructions are in Lacy's MLS account. Spot is marked in search/advanced_search/. Keep the wish list (Lacy wants both). Also update the "Live home search is coming soon" notes (homepage, search page, area pages, /featured/) and add IDX to the privacy notice. Lacy wants browsing without registering.
+- [x] Property search (Dec 8): free Flexmls IDX Lite Link (https://link.flexmls.com/1ze3kjshcl1j,4, made in Lacy's Flexmls: Menu > IDX Manager > Generate IDX Lite Link) embedded on search/advanced_search/ beside the wish list. No sign-up needed to browse. Coming-soon notes, /featured/ and the privacy notice updated.
 - [x] Lacy reviewed the privacy notice and site wording (Nov 23); blog draft note removed
 - [x] Remove the draft banner and footer links to /launch/
 - [x] Search engines: robots.txt allows crawling and lists the sitemap; noindex removed from the 53 sitemap pages (goes live with the launch merge). The 404, /launch/ and /review/ pages keep noindex on purpose.
