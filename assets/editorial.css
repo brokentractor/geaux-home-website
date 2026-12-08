@@ -220,3 +220,6 @@
 .review-agent-group+.review-agent-group {margin-top:70px;}
 .review-collection-intro {max-width:760px;font-size:17px;color:#626858;margin-bottom:55px;}
 @media(max-width:700px) {.client-review-grid {grid-template-columns:1fr;gap:24px;}.client-review-card {padding:26px;}.client-review-card blockquote {font-size:22px;}.review-agent-group+.review-agent-group {margin-top:48px;}}
+
+.opening-note a { display:inline-block; font-size:13px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:#e2cd96; text-decoration:none; border-bottom:1px solid #e2cd96; padding:8px 0 3px; }
+.opening-note a:hover { color:white; border-color:white; }
